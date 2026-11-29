@@ -7,7 +7,7 @@
   const W = 1206, SB = 186, FULL = 2436, MIN = 2334;
   const M = D.meta, C = D.comps;
   // GitHub에 폴더째 올라간 파일들의 실제 위치 (예: s/2_s폴더안에_A/home.webp)
-  const PATHS = {"s/cook_risotto_2.webp":"s/2_s폴더안에_A/cook_risotto_2.webp","s/cprofile.webp":"s/2_s폴더안에_A/cprofile.webp","s/detail_curry.webp":"s/2_s폴더안에_A/detail_curry.webp","s/cook_noodle_3.webp":"s/2_s폴더안에_A/cook_noodle_3.webp","s/done_risotto.webp":"s/2_s폴더안에_A/done_risotto.webp","s/cshare.webp":"s/2_s폴더안에_A/cshare.webp","s/cdeals.webp":"s/2_s폴더안에_A/cdeals.webp","s/ashop.webp":"s/2_s폴더안에_A/ashop.webp","s/cook_curry_3.webp":"s/2_s폴더안에_A/cook_curry_3.webp","s/cook_noodle_2.webp":"s/2_s폴더안에_A/cook_noodle_2.webp","s/agrow.webp":"s/2_s폴더안에_A/agrow.webp","s/detail_risotto.webp":"s/2_s폴더안에_A/detail_risotto.webp","s/acloset.webp":"s/2_s폴더안에_A/acloset.webp","s/cdeal.webp":"s/2_s폴더안에_A/cdeal.webp","s/cook_picnic_1.webp":"s/2_s폴더안에_A/cook_picnic_1.webp","s/cpost_photo.webp":"s/2_s폴더안에_A/cpost_photo.webp","s/cwrite.webp":"s/2_s폴더안에_A/cwrite.webp","s/cook_risotto_1.webp":"s/2_s폴더안에_A/cook_risotto_1.webp","s/csearch.webp":"s/2_s폴더안에_A/csearch.webp","s/cook_yogurt_1.webp":"s/2_s폴더안에_A/cook_yogurt_1.webp","s/cmain.webp":"s/2_s폴더안에_A/cmain.webp","s/cando.webp":"s/2_s폴더안에_A/cando.webp","s/amission.webp":"s/2_s폴더안에_A/amission.webp","s/cook_risotto_3.webp":"s/2_s폴더안에_A/cook_risotto_3.webp","s/apoints.webp":"s/2_s폴더안에_A/apoints.webp","s/detail_yogurt.webp":"s/2_s폴더안에_A/detail_yogurt.webp","s/cook_curry_1.webp":"s/2_s폴더안에_A/cook_curry_1.webp","s/astamp.webp":"s/2_s폴더안에_A/astamp.webp","s/cook_noodle_1.webp":"s/2_s폴더안에_A/cook_noodle_1.webp","s/cvote.webp":"s/2_s폴더안에_A/cvote.webp","s/done_yogurt.webp":"s/2_s폴더안에_A/done_yogurt.webp","s/amain.webp":"s/2_s폴더안에_A/amain.webp","s/cook_yogurt_2.webp":"s/2_s폴더안에_A/cook_yogurt_2.webp","s/done_curry.webp":"s/2_s폴더안에_A/done_curry.webp","s/detail_picnic.webp":"s/2_s폴더안에_A/detail_picnic.webp","s/done_picnic.webp":"s/2_s폴더안에_A/done_picnic.webp","s/cook_curry_2.webp":"s/2_s폴더안에_A/cook_curry_2.webp","s/cpost.webp":"s/2_s폴더안에_A/cpost.webp","s/detail_noodle.webp":"s/2_s폴더안에_A/detail_noodle.webp","s/done_noodle.webp":"s/2_s폴더안에_A/done_noodle.webp","s/login.webp":"s/3_s폴더안에_B/login.webp","s/reg_cam.webp":"s/3_s폴더안에_B/reg_cam.webp","s/sheet_yogurt.webp":"s/3_s폴더안에_B/sheet_yogurt.webp","s/reg_manual.webp":"s/3_s폴더안에_B/reg_manual.webp","s/reg_qr.webp":"s/3_s폴더안에_B/reg_qr.webp","s/reel_risotto.webp":"s/3_s폴더안에_B/reel_risotto.webp","s/reel_yogurt.webp":"s/3_s폴더안에_B/reel_yogurt.webp","s/fr_cold.webp":"s/3_s폴더안에_B/fr_cold.webp","s/splash.webp":"s/3_s폴더안에_B/splash.webp","s/fr_info_strip1.webp":"s/3_s폴더안에_B/fr_info_strip1.webp","s/ob1.webp":"s/3_s폴더안에_B/ob1.webp","s/rsearch.webp":"s/3_s폴더안에_B/rsearch.webp","s/fr_list.webp":"s/3_s폴더안에_B/fr_list.webp","s/mreport.webp":"s/3_s폴더안에_B/mreport.webp","s/p6.webp":"s/3_s폴더안에_B/p6.webp","s/ob4.webp":"s/3_s폴더안에_B/ob4.webp","s/reel_curry.webp":"s/3_s폴더안에_B/reel_curry.webp","s/mbadge.webp":"s/3_s폴더안에_B/mbadge.webp","s/home_strip1.webp":"s/3_s폴더안에_B/home_strip1.webp","s/ob3.webp":"s/3_s폴더안에_B/ob3.webp","s/fr_frozen.webp":"s/3_s폴더안에_B/fr_frozen.webp","s/fr_pop.webp":"s/3_s폴더안에_B/fr_pop.webp","s/fr_info.webp":"s/3_s폴더안에_B/fr_info.webp","s/fr_room.webp":"s/3_s폴더안에_B/fr_room.webp","s/p5.webp":"s/3_s폴더안에_B/p5.webp","s/reel_picnic.webp":"s/3_s폴더안에_B/reel_picnic.webp","s/fr_info_strip0.webp":"s/3_s폴더안에_B/fr_info_strip0.webp","s/ob2.webp":"s/3_s폴더안에_B/ob2.webp","s/reel_noodle.webp":"s/3_s폴더안에_B/reel_noodle.webp","s/p1.webp":"s/3_s폴더안에_B/p1.webp","s/p3.webp":"s/3_s폴더안에_B/p3.webp","s/reg_qr_done.webp":"s/3_s폴더안에_B/reg_qr_done.webp","s/sheet_picnic.webp":"s/3_s폴더안에_B/sheet_picnic.webp","s/my.webp":"s/3_s폴더안에_B/my.webp","s/sheet_noodle.webp":"s/3_s폴더안에_B/sheet_noodle.webp","s/sheet_risotto.webp":"s/3_s폴더안에_B/sheet_risotto.webp","s/p4.webp":"s/3_s폴더안에_B/p4.webp","s/sheet_curry.webp":"s/3_s폴더안에_B/sheet_curry.webp","s/home.webp":"s/3_s폴더안에_B/home.webp","s/home_strip0.webp":"s/3_s폴더안에_B/home_strip0.webp","s/p2.webp":"s/3_s폴더안에_B/p2.webp","ui/cta_cook_risotto_3.png":"ui/4_ui폴더안에/cta_cook_risotto_3.png","ui/vote_cmain_0.png":"ui/4_ui폴더안에/vote_cmain_0.png","ui/p1_chk1.png":"ui/4_ui폴더안에/p1_chk1.png","ui/cta_cook_noodle_2.png":"ui/4_ui폴더안에/cta_cook_noodle_2.png","ui/cta_cook_risotto_1.png":"ui/4_ui폴더안에/cta_cook_risotto_1.png","ui/navu_3.png":"ui/4_ui폴더안에/navu_3.png","ui/vote_cvote_0.png":"ui/4_ui폴더안에/vote_cvote_0.png","ui/fr_all.png":"ui/4_ui폴더안에/fr_all.png","ui/p1_chk2.png":"ui/4_ui폴더안에/p1_chk2.png","ui/cta_cook_curry_2.png":"ui/4_ui폴더안에/cta_cook_curry_2.png","ui/cta_cook_curry_3.png":"ui/4_ui폴더안에/cta_cook_curry_3.png","ui/navu_2.png":"ui/4_ui폴더안에/navu_2.png","ui/vote_cmain_2.png":"ui/4_ui폴더안에/vote_cmain_2.png","ui/nav_home.png":"ui/4_ui폴더안에/nav_home.png","ui/cta_cook_picnic_1.png":"ui/4_ui폴더안에/cta_cook_picnic_1.png","ui/cta_cook_yogurt_1.png":"ui/4_ui폴더안에/cta_cook_yogurt_1.png","ui/deal_plus.png":"ui/4_ui폴더안에/deal_plus.png","ui/vote_cvote_1.png":"ui/4_ui폴더안에/vote_cvote_1.png","ui/cat_sheet.png":"ui/4_ui폴더안에/cat_sheet.png","ui/nav_amain.png":"ui/4_ui폴더안에/nav_amain.png","ui/navu_1.png":"ui/4_ui폴더안에/navu_1.png","ui/cta_cook_yogurt_2.png":"ui/4_ui폴더안에/cta_cook_yogurt_2.png","ui/navu_4.png":"ui/4_ui폴더안에/navu_4.png","ui/nav_my.png":"ui/4_ui폴더안에/nav_my.png","ui/deal_fab.png":"ui/4_ui폴더안에/deal_fab.png","ui/cta_cook_risotto_2.png":"ui/4_ui폴더안에/cta_cook_risotto_2.png","ui/cta_cook_noodle_3.png":"ui/4_ui폴더안에/cta_cook_noodle_3.png","ui/navu_0.png":"ui/4_ui폴더안에/navu_0.png","ui/wear.png":"ui/4_ui폴더안에/wear.png","ui/cta_cook_noodle_1.png":"ui/4_ui폴더안에/cta_cook_noodle_1.png","ui/cta_cook_curry_1.png":"ui/4_ui폴더안에/cta_cook_curry_1.png","ui/p1_chk0.png":"ui/4_ui폴더안에/p1_chk0.png","ui/vote_cmain_1.png":"ui/4_ui폴더안에/vote_cmain_1.png","ui/vote_cvote_2.png":"ui/4_ui폴더안에/vote_cvote_2.png","reels/yogurt_ui.png":"reels/5_reels폴더안에_이미지/yogurt_ui.png","reels/noodle_ui.png":"reels/5_reels폴더안에_이미지/noodle_ui.png","reels/curry_ui.png":"reels/5_reels폴더안에_이미지/curry_ui.png","reels/picnic_ui.png":"reels/5_reels폴더안에_이미지/picnic_ui.png","reels/risotto_ui.png":"reels/5_reels폴더안에_이미지/risotto_ui.png","reels/picnic.mp4":"reels/6_reels폴더안에_영상1/picnic.mp4","reels/curry.mp4":"reels/6_reels폴더안에_영상1/curry.mp4","reels/noodle.mp4":"reels/7_reels폴더안에_영상2/noodle.mp4","reels/yogurt.mp4":"reels/8_reels폴더안에_영상3/yogurt.mp4","reels/risotto.mp4":"reels/8_reels폴더안에_영상3/risotto.mp4"};
+  const PATHS = {"s/cook_risotto_2.webp":"s/2_s폴더안에_A/cook_risotto_2.webp","s/cprofile.webp":"s/2_s폴더안에_A/cprofile.webp","s/detail_curry.webp":"s/2_s폴더안에_A/detail_curry.webp","s/done_risotto.webp":"s/2_s폴더안에_A/done_risotto.webp","s/cshare.webp":"s/2_s폴더안에_A/cshare.webp","s/cdeals.webp":"s/2_s폴더안에_A/cdeals.webp","s/ashop.webp":"s/2_s폴더안에_A/ashop.webp","s/cook_curry_3.webp":"s/2_s폴더안에_A/cook_curry_3.webp","s/cook_noodle_2.webp":"s/2_s폴더안에_A/cook_noodle_2.webp","s/agrow.webp":"s/2_s폴더안에_A/agrow.webp","s/detail_risotto.webp":"s/2_s폴더안에_A/detail_risotto.webp","s/acloset.webp":"s/2_s폴더안에_A/acloset.webp","s/cdeal.webp":"s/2_s폴더안에_A/cdeal.webp","s/cook_picnic_1.webp":"s/2_s폴더안에_A/cook_picnic_1.webp","s/cpost_photo.webp":"s/2_s폴더안에_A/cpost_photo.webp","s/cwrite.webp":"s/2_s폴더안에_A/cwrite.webp","s/cook_risotto_1.webp":"s/2_s폴더안에_A/cook_risotto_1.webp","s/csearch.webp":"s/2_s폴더안에_A/csearch.webp","s/cook_yogurt_1.webp":"s/2_s폴더안에_A/cook_yogurt_1.webp","s/cmain.webp":"s/2_s폴더안에_A/cmain.webp","s/cando.webp":"s/2_s폴더안에_A/cando.webp","s/amission.webp":"s/2_s폴더안에_A/amission.webp","s/cook_risotto_3.webp":"s/2_s폴더안에_A/cook_risotto_3.webp","s/detail_yogurt.webp":"s/2_s폴더안에_A/detail_yogurt.webp","s/cook_curry_1.webp":"s/2_s폴더안에_A/cook_curry_1.webp","s/astamp.webp":"s/2_s폴더안에_A/astamp.webp","s/cook_noodle_1.webp":"s/2_s폴더안에_A/cook_noodle_1.webp","s/cvote.webp":"s/2_s폴더안에_A/cvote.webp","s/done_yogurt.webp":"s/2_s폴더안에_A/done_yogurt.webp","s/amain.webp":"s/2_s폴더안에_A/amain.webp","s/cook_yogurt_2.webp":"s/2_s폴더안에_A/cook_yogurt_2.webp","s/done_curry.webp":"s/2_s폴더안에_A/done_curry.webp","s/detail_picnic.webp":"s/2_s폴더안에_A/detail_picnic.webp","s/done_picnic.webp":"s/2_s폴더안에_A/done_picnic.webp","s/cook_curry_2.webp":"s/2_s폴더안에_A/cook_curry_2.webp","s/cpost.webp":"s/2_s폴더안에_A/cpost.webp","s/detail_noodle.webp":"s/2_s폴더안에_A/detail_noodle.webp","s/done_noodle.webp":"s/2_s폴더안에_A/done_noodle.webp","s/login.webp":"s/3_s폴더안에_B/login.webp","s/sheet_yogurt.webp":"s/3_s폴더안에_B/sheet_yogurt.webp","s/reel_risotto.webp":"s/3_s폴더안에_B/reel_risotto.webp","s/reel_yogurt.webp":"s/3_s폴더안에_B/reel_yogurt.webp","s/splash.webp":"s/3_s폴더안에_B/splash.webp","s/fr_info_strip1.webp":"s/3_s폴더안에_B/fr_info_strip1.webp","s/ob1.webp":"s/3_s폴더안에_B/ob1.webp","s/rsearch.webp":"s/3_s폴더안에_B/rsearch.webp","s/fr_list.webp":"s/3_s폴더안에_B/fr_list.webp","s/mreport.webp":"s/3_s폴더안에_B/mreport.webp","s/p6.webp":"s/3_s폴더안에_B/p6.webp","s/ob4.webp":"s/3_s폴더안에_B/ob4.webp","s/reel_curry.webp":"s/3_s폴더안에_B/reel_curry.webp","s/mbadge.webp":"s/3_s폴더안에_B/mbadge.webp","s/home_strip1.webp":"s/3_s폴더안에_B/home_strip1.webp","s/ob3.webp":"s/3_s폴더안에_B/ob3.webp","s/fr_pop.webp":"s/3_s폴더안에_B/fr_pop.webp","s/fr_info.webp":"s/3_s폴더안에_B/fr_info.webp","s/p5.webp":"s/3_s폴더안에_B/p5.webp","s/reel_picnic.webp":"s/3_s폴더안에_B/reel_picnic.webp","s/fr_info_strip0.webp":"s/3_s폴더안에_B/fr_info_strip0.webp","s/ob2.webp":"s/3_s폴더안에_B/ob2.webp","s/reel_noodle.webp":"s/3_s폴더안에_B/reel_noodle.webp","s/p3.webp":"s/3_s폴더안에_B/p3.webp","s/sheet_picnic.webp":"s/3_s폴더안에_B/sheet_picnic.webp","s/my.webp":"s/3_s폴더안에_B/my.webp","s/sheet_noodle.webp":"s/3_s폴더안에_B/sheet_noodle.webp","s/sheet_risotto.webp":"s/3_s폴더안에_B/sheet_risotto.webp","s/p4.webp":"s/3_s폴더안에_B/p4.webp","s/sheet_curry.webp":"s/3_s폴더안에_B/sheet_curry.webp","s/home.webp":"s/3_s폴더안에_B/home.webp","s/home_strip0.webp":"s/3_s폴더안에_B/home_strip0.webp","s/p2.webp":"s/3_s폴더안에_B/p2.webp","ui/cta_cook_risotto_3.png":"ui/4_ui폴더안에/cta_cook_risotto_3.png","ui/vote_cmain_0.png":"ui/4_ui폴더안에/vote_cmain_0.png","ui/p1_chk1.png":"ui/4_ui폴더안에/p1_chk1.png","ui/cta_cook_noodle_2.png":"ui/4_ui폴더안에/cta_cook_noodle_2.png","ui/cta_cook_risotto_1.png":"ui/4_ui폴더안에/cta_cook_risotto_1.png","ui/navu_3.png":"ui/4_ui폴더안에/navu_3.png","ui/vote_cvote_0.png":"ui/4_ui폴더안에/vote_cvote_0.png","ui/fr_all.png":"ui/4_ui폴더안에/fr_all.png","ui/p1_chk2.png":"ui/4_ui폴더안에/p1_chk2.png","ui/cta_cook_curry_2.png":"ui/4_ui폴더안에/cta_cook_curry_2.png","ui/cta_cook_curry_3.png":"ui/4_ui폴더안에/cta_cook_curry_3.png","ui/navu_2.png":"ui/4_ui폴더안에/navu_2.png","ui/vote_cmain_2.png":"ui/4_ui폴더안에/vote_cmain_2.png","ui/nav_home.png":"ui/4_ui폴더안에/nav_home.png","ui/cta_cook_picnic_1.png":"ui/4_ui폴더안에/cta_cook_picnic_1.png","ui/cta_cook_yogurt_1.png":"ui/4_ui폴더안에/cta_cook_yogurt_1.png","ui/deal_plus.png":"ui/4_ui폴더안에/deal_plus.png","ui/vote_cvote_1.png":"ui/4_ui폴더안에/vote_cvote_1.png","ui/cat_sheet.png":"ui/4_ui폴더안에/cat_sheet.png","ui/nav_amain.png":"ui/4_ui폴더안에/nav_amain.png","ui/navu_1.png":"ui/4_ui폴더안에/navu_1.png","ui/cta_cook_yogurt_2.png":"ui/4_ui폴더안에/cta_cook_yogurt_2.png","ui/navu_4.png":"ui/4_ui폴더안에/navu_4.png","ui/nav_my.png":"ui/4_ui폴더안에/nav_my.png","ui/deal_fab.png":"ui/4_ui폴더안에/deal_fab.png","ui/cta_cook_risotto_2.png":"ui/4_ui폴더안에/cta_cook_risotto_2.png","ui/navu_0.png":"ui/4_ui폴더안에/navu_0.png","ui/wear.png":"ui/4_ui폴더안에/wear.png","ui/cta_cook_noodle_1.png":"ui/4_ui폴더안에/cta_cook_noodle_1.png","ui/cta_cook_curry_1.png":"ui/4_ui폴더안에/cta_cook_curry_1.png","ui/p1_chk0.png":"ui/4_ui폴더안에/p1_chk0.png","ui/vote_cmain_1.png":"ui/4_ui폴더안에/vote_cmain_1.png","ui/vote_cvote_2.png":"ui/4_ui폴더안에/vote_cvote_2.png","reels/yogurt_ui.png":"reels/5_reels폴더안에_이미지/yogurt_ui.png","reels/noodle_ui.png":"reels/5_reels폴더안에_이미지/noodle_ui.png","reels/curry_ui.png":"reels/5_reels폴더안에_이미지/curry_ui.png","reels/picnic_ui.png":"reels/5_reels폴더안에_이미지/picnic_ui.png","reels/risotto_ui.png":"reels/5_reels폴더안에_이미지/risotto_ui.png","reels/picnic.mp4":"reels/6_reels폴더안에_영상1/picnic.mp4","reels/curry.mp4":"reels/6_reels폴더안에_영상1/curry.mp4","reels/noodle.mp4":"reels/7_reels폴더안에_영상2/noodle.mp4","reels/yogurt.mp4":"reels/8_reels폴더안에_영상3/yogurt.mp4","reels/risotto.mp4":"reels/8_reels폴더안에_영상3/risotto.mp4"};
   const R = (p) => '/' + (PATHS[p] || p);
   const S = (id) => R(`s/${id}.webp`);
   const U = (n) => R(`ui/${n}.png`);
@@ -21,10 +21,11 @@
   const isTyping = () => { const a = document.activeElement; return a && (a.tagName === 'INPUT' && a.type !== 'time' && a.type !== 'file' || a.tagName === 'TEXTAREA'); };
   function layout() {
     if (isTyping() && baseH) {
-      const vv = window.visualViewport, visH = vv ? vv.height : innerHeight;
-      const kb = Math.max(0, baseH - visH);
-      document.querySelectorAll('.typing').forEach(b => b.style.transform = `translateY(${-kb / scale}px)`);
-      if (window.scrollY) window.scrollTo(0, 0);
+      const vv = window.visualViewport;
+      // 입력창 아래쪽을 '보이는 화면'의 맨 아래(키보드 바로 위)에 맞춤
+      const visBottom = vv ? vv.offsetTop + vv.height : innerHeight;
+      const shift = Math.min(0, visBottom - baseH);
+      document.querySelectorAll('.typing').forEach(b => b.style.transform = `translateY(${shift / scale}px)`);
       return;
     }
     baseH = innerHeight;
@@ -38,7 +39,7 @@
   }
   addEventListener('resize', layout);
   addEventListener('orientationchange', () => setTimeout(layout, 300));
-  if (window.visualViewport) visualViewport.addEventListener('resize', layout);
+  if (window.visualViewport) { visualViewport.addEventListener('resize', layout); visualViewport.addEventListener('scroll', () => isTyping() && layout()); }
 
   /* ---------------- DOM 도우미 ---------------- */
   const el = (t, c, p) => { const e = document.createElement(t); if (c) e.className = c; if (p) p.appendChild(e); return e; };
@@ -158,10 +159,14 @@
   { // 온보딩 4장 (스와이프)
     const s = screen('ob', { noImg: true }); s.dataset.bg = 'rgb(253,253,253)';
     const slider = el('div', 'slider', s.content); at(slider, 0, 0, W, FULL);
+    const SPLIT = 2080 - SB;   // 이 아래(점 + 버튼)는 고정, 위쪽 그림만 넘어감
+    slider.style.height = SPLIT + 'px';
     const track = el('div', 'track', slider);
     [1, 2, 3, 4].forEach(i => { const im = el('img', '', track); im.src = S('ob' + i); });
+    const bot = el('div', 'obbot', s.content); at(bot, 0, SPLIT, W, 2622 - 2080);
+    const bots = [1, 2, 3, 4].map(i => img(S('ob' + i), bot, 0, -SPLIT));
     let idx = 0;
-    const setIdx = (i, anim = true) => { idx = Math.max(0, Math.min(3, i)); track.style.transition = anim ? 'transform .38s cubic-bezier(.2,.8,.2,1)' : 'none'; track.style.transform = `translateX(${-idx * W}px)`; };
+    const setIdx = (i, anim = true) => { idx = Math.max(0, Math.min(3, i)); track.style.transition = anim ? 'transform .38s cubic-bezier(.2,.8,.2,1)' : 'none'; track.style.transform = `translateX(${-idx * W}px)`; bots.forEach((b, k) => b.style.opacity = k === idx ? 1 : 0); };
     hs(s.content, [60, 2280, 1146, 2470], () => idx < 3 ? setIdx(idx + 1) : go('login'), { r: 50 });
     enter.ob = () => setIdx(idx, false);
     swipeX(slider, d => setIdx(idx + d), dx => { track.style.transition = 'none'; let x = -idx * W + dx; if ((idx === 0 && dx > 0) || (idx === 3 && dx < 0)) x = -idx * W + dx * .35; track.style.transform = `translateX(${x}px)`; }, () => setIdx(idx));
@@ -203,7 +208,8 @@
     };
     hs(s.content, [60, 1470, 1146, 1640], () => { const v = !all.value; items.forEach(i => i.set(v)); all.set(v); pop(all); cta.classList.toggle('disabled', !v); }, { r: 30 });
     hs(s.content, [60, 2238, 1146, 2409], () => { if (items[0].value && items[1].value) go('p2'); else { pop(all, 'shake'); toast('필수 항목에 동의해 주세요'); } }, { r: 50 });
-    enter.p1 = () => pop(pill, 'dropout');
+    pill.style.opacity = 0;
+    enter.p1 = () => { pill.style.opacity = ''; pop(pill, 'dropout'); clearTimeout(pill.t); pill.t = setTimeout(() => { pill.classList.remove('dropout'); pill.style.opacity = 0; }, 3500); };
   }
   // 칩: 처음엔 모두 선택 안 됨. counter가 있으면 'N개 선택됨' 표시
   function chips(s, list, prefix, single, counter) {
@@ -283,7 +289,7 @@
     hs(c, b(140, 4500, 1270, 5650), () => go('cpost_photo'), { r: 40 });
     // 가로 스크롤 카드 안 터치
     const strips = c.querySelectorAll('.hscroll');
-    if (strips[0]) [60, 636, 1212].forEach(x => hs(strips[0], [x, 0, x + 515, 420], () => go('fr_info'), { r: 30 }));
+    if (strips[0]) [60, 636, 1212].forEach(x => hs(strips[0], [x, 0, x + 515, 420], () => go('fd_onion'), { r: 30 }));
     if (strips[1]) [60, 528, 995, 1464].forEach((x, i) => hs(strips[1], [x, 0, x + 430, 800], () => openReels(i), { r: 30 }));
     strips.forEach(st => st.oy = 0);
     navbar(s, 'home');
@@ -450,11 +456,11 @@
       const nx = i < COOK[e] ? `cook_${e}_${i + 1}` : 'done_' + e;
       // '다음' 버튼: 화면 하단 고정
       const c = M[id].ctas[M[id].ctas.length - 1], cy0 = c[1] - 14, ch = c[3] + 14 - cy0;
-      const bar = pin(cs, null, cy0, ch + 80, 30); bar.classList.add('ctabar');
-      const fade = el('div', 'ctafade', bar); fade.style.background = `linear-gradient(rgba(${M[id].bg.join(',')},0), rgb(${M[id].bg.join(',')}) 70px)`;
-      img(U('cta_' + id), bar, 0, 0, 'ctaimg');
-      hs(bar, [c[0] - 30, c[1], c[2] - 30, c[3]], () => go(nx), { r: 50 });
-      cs.content.style.height = (parseFloat(cs.content.style.height) + 100) + 'px';
+      const flow = el('div', 'ctaflow', cs.content); flow.style.height = cs.content.style.height;
+      const spacer = el('div', '', flow); spacer.style.height = (cy0 - SB) + 'px';
+      const bar = el('div', 'ctasticky', flow); bar.style.height = ch + 'px'; bar.style.background = `rgb(${M[id].bg.join(',')})`; bar.oy = cy0;
+      img(U('cta_' + id), bar, 30, 0, 'ctaimg');
+      hs(bar, [c[0], c[1], c[2], c[3]], () => go(nx), { r: 50 });
       if (D.dyn.timer[id]) timer(cs, D.dyn.timer[id]);
     }
     const ds = screen('done_' + e); back(ds);
@@ -621,7 +627,9 @@
   /* =========================================================
      내 냉장고
      ========================================================= */
-  const POPS = { fr_cold: [3, 4, 5, 6, 7, 8, 9, 10, 11], fr_frozen: [19, 20, 21, 22, 23, 24, 25, 26, 1], fr_room: [2, 12, 13, 14, 15, 16, 17, 18, 27] };
+  const POPS = { fr_cold: ['banana', 'onion', 'grape', 'pepper', 'yogurt', 'egg', 'apple', 'daepa', 'milk'], fr_frozen: ['chicken', 'icecream', 'mandu', 'mozza', 'tteok', 'shrimprice', 'mealkit', 'garlic', 'fish'], fr_room: ['ham', 'baguette', 'ramen', 'seaweed', 'tuna', 'chips', 'rice', 'jelly', 'corn'] };
+  const POPW = {"chicken": 394, "icecream": 595, "mandu": 394, "mozza": 438, "tteok": 394, "shrimprice": 500, "mealkit": 394, "garlic": 438, "fish": 394, "ham": 394, "banana": 394, "onion": 394, "grape": 452, "pepper": 394, "yogurt": 394, "egg": 394, "apple": 394, "daepa": 394, "milk": 394, "baguette": 394, "ramen": 394, "seaweed": 394, "tuna": 394, "chips": 394, "rice": 394, "jelly": 394, "corn": 435};
+  let sortSel = 2; const sortDraws = []; function drawAll() { sortDraws.forEach(f => f()); }   // 정렬: 0 기본순, 1 최신 구매순, 2 소비기한 임박순, 3 남은 양순
   const sheetLayer = (s, src, w, h, onTap) => {
     const dim = el('div', 'modaldim', s); dim.dataset.fill = 1;
     const sh = el('div', 'modal', s); const im = img(U(src), sh, 0, 0);
@@ -631,28 +639,54 @@
     dim.addEventListener('click', close);
     sh.oy = 0; return { dim, sh, open, close };
   };
+  // 시트를 아래로 끌어서 닫기
+  function dragClose(L) {
+    let y0 = null, dy = 0;
+    L.sh.addEventListener('pointerdown', e => { y0 = e.clientY; dy = 0; });
+    L.sh.addEventListener('pointermove', e => { if (y0 === null) return; dy = (e.clientY - y0) / scale; if (dy > 8) { L.sh.style.transition = 'none'; L.sh.style.transform = `translateY(${dy}px)`; } });
+    const end = () => { if (y0 === null) return; y0 = null; L.sh.style.transition = ''; L.sh.style.transform = ''; if (dy > 220) { window.__swipeAt = Date.now(); L.close(); } };
+    L.sh.addEventListener('pointerup', end); L.sh.addEventListener('pointercancel', end);
+  }
   ['fr_cold', 'fr_frozen', 'fr_room'].forEach(id => {
     const s = screen(id), c = s.content;
-    const tabsX = { fr_cold: [400, 560], fr_frozen: [590, 760], fr_room: [790, 950] };
-    Object.entries(tabsX).forEach(([to, [a, b]]) => hs(c, [a, 500, b, 620], () => to !== id && replace(to), { r: 50 }));
+    const tabsX = { fr_cold: [403, 567, '냉장'], fr_frozen: [595, 759, '냉동'], fr_room: [787, 951, '실온'] };
+    Object.entries(tabsX).forEach(([to, [a, b, t]]) => hs(c, [a, 520, b, 650], () => to !== id && replace(to), { r: 50 }));
+    const [ta, tb, tt] = tabsX[id]; const on = el('div', 'tabon', c); at(on, ta, 539 - SB, tb - ta, 88); on.textContent = tt;   // 선택된 탭 색
     // 카테고리 정렬 시트
     const cat = sheetLayer(s, 'cat_sheet', 1248, 1250); cat.sh.classList.add('bottom'); cat.sh.style.left = '-19px';
     hs(cat.sh, [19, 950, 1225, 1120], cat.close, { r: 0 });
-    [[19, 166, 1225, 336], [19, 344, 1225, 514], [19, 520, 1225, 690], [19, 696, 1225, 866]].forEach(b => hs(cat.sh, b, () => { setTimeout(cat.close, 200); }, { r: 0 }));
+    // 정렬: 고른 항목에 체크 (기존 체크는 가리고 새로 그림)
+    const ck = el('div', 'sortck', cat.sh); const bold = el('div', 'sortbold', cat.sh);
+    const ROWS = [[19, 166, 1225, 336], [19, 344, 1225, 514], [19, 520, 1225, 690], [19, 696, 1225, 866]];
+    const NAMES = ['기본순', '최신 구매순', '소비기한 임박순', '남은 양순'];
+    const cover = el('div', 'sortcover', cat.sh); at(cover, 1090, 570, 80, 64);
+    const coverT = el('div', 'sortcover', cat.sh); at(coverT, 95, 572, 320, 60);
+    const plain = el('div', 'sortplain', cat.sh); at(plain, 100, 572, 320, 56); plain.textContent = NAMES[2];
+    const drawSort = () => {
+      const [, y0, , y1] = ROWS[sortSel], cy = (y0 + y1) / 2;
+      at(ck, 1100, cy - 30, 60, 60);
+      bold.textContent = NAMES[sortSel]; at(bold, 100, cy - 28, 600, 56);
+    };
+    ROWS.forEach((b, i) => hs(cat.sh, b, () => { sortSel = i; document.querySelectorAll('.sortck').forEach(() => {}); drawAll(); setTimeout(cat.close, 250); }, { r: 0 }));
+    sortDraws.push(drawSort); drawSort();
     hs(c, [40, 500, 380, 620], cat.open, { r: 50 });
     // 식재료 팝오버
     const dim = el('div', 'frdim', c); at(dim, 0, 0, W, parseFloat(c.style.height));
     const pp = img('', c, 0, 0, 'frpop');
     const close = () => { dim.classList.remove('on'); pp.classList.remove('on'); };
     dim.addEventListener('click', close);
-    const PX = [120, 490, 687], PY = [1296, 1790, 1844];
+    const PY = [1300, 1790, 1844];
+    let popKey = null;
     POPS[id].forEach((n, k) => {
-      const col = k % 3, row = Math.floor(k / 3);
+      const col = k % 3, row = Math.floor(k / 3), w = POPW[n] || 394;
+      const x = col === 0 ? 124 : col === 1 ? Math.min(491, 1166 - w) : 1086 - w;
       hs(c, [40 + col * 380, 880 + row * 495, 40 + col * 380 + 360, 880 + row * 495 + 460], () => {
-        pp.src = U('pop_' + n); at(pp, PX[col], PY[row] - SB); dim.classList.add('on'); pp.classList.add('on');
+        popKey = n; pp.src = U('pop_' + n); at(pp, x, PY[row] - SB); dim.classList.add('on'); pp.classList.add('on');
       }, { r: 30, dim: false });
     });
-    pp.addEventListener('click', e => { e.stopPropagation(); const r = pp.getBoundingClientRect(); const y = (e.clientY - r.top) / scale; if (y > 280) { close(); go('fr_info'); } });
+    pp.addEventListener('click', e => { e.stopPropagation(); close(); if (popKey) go('fd_' + popKey); });
+    if (id === 'fr_room') { const j = el('div', 'frlabel', c); at(j, 527, 2406 - SB, 139, 74); j.textContent = '젤리'; }
+    s.content.style.height = (parseFloat(c.style.height) + 140) + 'px';
     // 하단 독 (고정)
     const dock = pin(s, U('dock_' + id), C.dock.y0, 2800 - C.dock.y0 + 40);
     hs(dock, [76, 2577, 276, 2777], () => tab('home'), { r: 100, dim: false });
@@ -660,14 +694,14 @@
     hs(dock, [740, 2580, 925, 2780], () => go('reg_qr'), { r: 60 });
     hs(dock, [920, 2580, 1110, 2780], () => go('reg_cam'), { r: 60 });
     // '전체보기' 버튼: 스크롤과 상관없이 독 위에 고정
-    const all = pin(s, U('fr_all'), 2441, 2800 - 2441 + 40, 479);
-    hs(all, [479 - 479, 2441, 727 - 479, 2548], () => go('fr_list'), { r: 54 });
+    const all = pin(s, null, 0, 2800 - 2560 + 40 + 96, 483); all.classList.add('frall'); all.textContent = '전체보기';
+    all.addEventListener('click', e => { e.stopPropagation(); go('fr_list'); });
   });
   function replace(id) { if (busy) return; history.replaceState({ id }, '', '#' + id); show(id, 'tab'); }
-  { // 식재료 정보
-    const s = screen('fr_info'); back(s);
+  function detail(sid) { // 식재료 상세
+    const s = screen(sid); back(s);
     const eat = sheetLayer(s, 'eat_sheet', 1368, 873); eat.sh.classList.add('bottom'); eat.sh.style.left = '-18px';
-    const cta = M.fr_info.ctas[0]; hs(s.content, cta, () => eat.open(), { r: 50 });
+    const cta = M[sid].ctas[0]; hs(s.content, cta, () => eat.open(), { r: 50 });
     hs(eat.sh, [60, 600, 1180, 785], () => { eat.close(); toast(`${amount}개 먹었다고 기록했어요!`); }, { r: 50 });
     // 먹은 양 슬라이더 (0~6개, 손가락으로 끌기 + 1~4개 칩)
     const MAX = 6, TX0 = 85, TX1 = 1156;
@@ -694,23 +728,27 @@
     const open0 = eat.open; eat.open = () => { setAmt(4); open0(); };
     const st = s.content.querySelector('.hscroll'); if (st) { st.oy = 0; [0, 1, 2, 3].forEach(i => hs(st, [66 + i * 476, 0, 66 + i * 476 + 450, 800], () => openReels(i), { r: 30 })); }
   }
+  ['fr_info', ...Object.values(POPS).flat().map(k => 'fd_' + k)].forEach(detail);
   { // 세부 리스트
     const s = screen('fr_list'); back(s);
-    [1040, 1430, 1820, 2210, 2600].forEach(y => hs(s.content, [40, y - 60, 1166, y + 300], () => go('fr_info'), { r: 30 }));
+    [1040, 1430, 1820, 2210, 2600].forEach((y, i) => hs(s.content, [40, y - 60, 1166, y + 300], () => go(['fd_tteok', 'fd_garlic', 'fd_egg', 'fd_onion', 'fd_onion'][i]), { r: 30 }));
     [0, 1, 2, 3].forEach(i => hs(s.content, [60 + i * 300, 3200, 60 + i * 300 + 280, 3950], () => openReels(i), { r: 30 }));
   }
   /* ---------------- 식재료 등록 ---------------- */
+  // 하단 메뉴: 냉장고 화면과 같은 높이·위치로 화면 아래에 고정
+  const REGDOCK = {"reg_cam": {"y0": 2300, "h": 322, "from": 306, "dx": 3}, "reg_qr": {"y0": 2300, "h": 322, "from": 297, "dx": 12}, "reg_qr_done": {"y0": 2300, "h": 322, "from": 297, "dx": 12}, "reg_manual": {"y0": 2300, "h": 322, "from": 300, "dx": 3}};
   const regDock = (s) => {
-    hs(s.content, [57, 2335, 257, 2535], goBack, { r: 100, dim: false });
-    hs(s.content, [360, 2340, 550, 2530], () => go('fr_cold'), { r: 60 });
-    hs(s.content, [550, 2340, 745, 2530], () => replace('reg_manual'), { r: 60 });
-    hs(s.content, [745, 2340, 925, 2530], () => replace('reg_qr'), { r: 60 });
-    hs(s.content, [925, 2340, 1110, 2530], () => replace('reg_cam'), { r: 60 });
+    const d = REGDOCK[s.sid]; const l = pin(s, U('dock_' + s.sid), d.y0, d.from, d.dx); l.classList.add('regdock');
+    hs(l, [57, 2335, 257, 2535], goBack, { r: 100, dim: false });
+    hs(l, [360, 2340, 550, 2530], () => go('fr_cold'), { r: 60 });
+    hs(l, [550, 2340, 745, 2530], () => replace('reg_manual'), { r: 60 });
+    hs(l, [745, 2340, 925, 2530], () => replace('reg_qr'), { r: 60 });
+    hs(l, [925, 2340, 1110, 2530], () => replace('reg_cam'), { r: 60 });
   };
   {
     const s = screen('reg_cam'); regDock(s);
     hs(s.content, [597, 450, 830, 560], () => replace('reg_qr'), { r: 50 });
-    const conf = sheetLayer(s, 'reg_confirm', 1242, 2124); conf.sh.classList.add('center'); conf.sh.style.left = '-18px';
+    const conf = sheetLayer(s, 'reg_confirm', 1242, 2124); conf.sh.classList.add('bottom', 'tall'); conf.sh.style.left = '-18px'; dragClose(conf);
     hs(conf.sh, [40, 1800, 1200, 2080], () => { conf.close(); go('fr_cold'); }, { r: 50 });
     const flash = el('div', 'flash', s); flash.dataset.fill = 1;
     // ---- 실제 카메라 ----
@@ -783,7 +821,7 @@
   }
   {
     const s = screen('reg_qr'); regDock(s); let t = null, failed = 0;
-    hs(s.content, [365, 490, 597, 610], () => replace('reg_cam'), { r: 50 });
+    hs(s.content, [365, 436, 597, 556], () => replace('reg_cam'), { r: 50 });
     const cv = el('canvas', 'memberqr', s.content); cv.width = cv.height = 516; at(cv, 345, 801 - SB, 516, 516);
     const ok = drawMemberQR(cv); if (!ok) cv.style.display = 'none';
     const no = el('div', 'memberno', s.content); at(no, 0, 1400 - SB, W, 60); no.textContent = '회원번호 ' + MEMBER;

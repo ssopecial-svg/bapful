@@ -203,3 +203,28 @@ img { display: block; -webkit-user-drag: none; user-select: none; pointer-events
 .camview canvas { display: none; }
 .camview.frozen canvas { display: block; }
 .camframe { z-index: 6; pointer-events: none; }
+
+/* ===== 11/30 수정 ===== */
+/* 온보딩: 아래(점·버튼) 고정 */
+.obbot { position: absolute; overflow: hidden; z-index: 2; }
+.obbot img { transition: opacity .3s ease; }
+/* 조리모드 '다음': 원래 자리, 화면보다 길면 아래에 붙음 */
+.ctaflow { position: absolute; left: 0; top: 0; width: 1206px; pointer-events: none; z-index: 6; }
+.ctasticky { position: sticky; bottom: 40px; width: 1206px; pointer-events: auto; }
+/* 냉장고 탭 선택 색 */
+.tabon { position: absolute; z-index: 6; border-radius: 44px; background: rgb(51,51,51); color: #fff; font-size: 40px; font-weight: 500; letter-spacing: -.5px; display: flex; align-items: center; justify-content: center; pointer-events: none; }
+/* 정렬 체크 */
+.sortcover { position: absolute; background: #fff; z-index: 6; }
+.sortplain { position: absolute; z-index: 7; background: #fff; color: #111; font-size: 44px; font-weight: 400; letter-spacing: -.5px; display: flex; align-items: center; white-space: nowrap; }
+.sortbold { position: absolute; z-index: 8; background: #fff; color: #111; font-size: 44px; font-weight: 700; letter-spacing: -.5px; display: flex; align-items: center; white-space: nowrap; width: auto !important; padding-right: 20px; }
+.sortck { position: absolute; z-index: 8; }
+.sortck::after { content: ''; position: absolute; left: 14px; top: 4px; width: 20px; height: 38px; border: solid #111; border-width: 0 6px 6px 0; transform: rotate(40deg); }
+/* 냉장고 라벨 / 전체보기 */
+.frlabel { position: absolute; z-index: 4; background: #fff; border-radius: 37px; color: #222; font-size: 38px; font-weight: 500; display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 8px rgba(0,0,0,.06); pointer-events: none; }
+.frall { width: 242px; height: 84px; border-radius: 42px; background: rgba(60,60,60,.62); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); color: #fff; font-size: 42px; font-weight: 600; letter-spacing: -.5px; display: flex; align-items: center; justify-content: center; cursor: pointer; z-index: 19; transition: transform .12s; }
+.frall:active { transform: scale(.95); }
+/* 등록 확인: 아래에서 올라오는 시트 (하단 메뉴 위를 덮음) */
+.modal.bottom.tall { z-index: 60; touch-action: none; }
+.modal.bottom.tall::before { content: ''; position: absolute; left: 50%; top: 30px; width: 120px; height: 12px; margin-left: -60px; border-radius: 6px; background: rgba(0,0,0,.15); z-index: 2; }
+.modaldim { z-index: 55; }
+.modal { z-index: 56; }
