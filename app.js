@@ -628,7 +628,7 @@
      내 냉장고
      ========================================================= */
   const POPS = { fr_cold: ['banana', 'onion', 'grape', 'pepper', 'yogurt', 'egg', 'apple', 'daepa', 'milk'], fr_frozen: ['chicken', 'icecream', 'mandu', 'mozza', 'tteok', 'shrimprice', 'mealkit', 'garlic', 'fish'], fr_room: ['ham', 'baguette', 'ramen', 'seaweed', 'tuna', 'chips', 'rice', 'jelly', 'corn'] };
-  const POPW = {"chicken": 394, "icecream": 595, "mandu": 394, "mozza": 438, "tteok": 394, "shrimprice": 500, "mealkit": 394, "garlic": 438, "fish": 394, "ham": 394, "banana": 394, "onion": 394, "grape": 452, "pepper": 394, "yogurt": 394, "egg": 394, "apple": 394, "daepa": 394, "milk": 394, "baguette": 394, "ramen": 394, "seaweed": 394, "tuna": 394, "chips": 394, "rice": 394, "jelly": 394, "corn": 435};
+  const POPW = {"chicken": 399, "icecream": 603, "mandu": 399, "mozza": 444, "tteok": 399, "shrimprice": 507, "mealkit": 399, "garlic": 444, "fish": 399, "ham": 399, "banana": 399, "onion": 399, "grape": 459, "pepper": 399, "yogurt": 399, "egg": 399, "apple": 399, "daepa": 399, "milk": 399, "baguette": 399, "ramen": 399, "seaweed": 399, "tuna": 399, "chips": 399, "rice": 399, "jelly": 399, "corn": 441};
   let sortSel = 2; const sortDraws = []; function drawAll() { sortDraws.forEach(f => f()); }   // 정렬: 0 기본순, 1 최신 구매순, 2 소비기한 임박순, 3 남은 양순
   const sheetLayer = (s, src, w, h, onTap) => {
     const dim = el('div', 'modaldim', s); dim.dataset.fill = 1;
