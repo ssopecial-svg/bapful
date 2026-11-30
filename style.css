@@ -228,3 +228,14 @@ img { display: block; -webkit-user-drag: none; user-select: none; pointer-events
 .modal.bottom.tall::before { content: ''; position: absolute; left: 50%; top: 30px; width: 120px; height: 12px; margin-left: -60px; border-radius: 6px; background: rgba(0,0,0,.15); z-index: 2; }
 .modaldim { z-index: 55; }
 .modal { z-index: 56; }
+
+/* ===== 12/01 릴스 하단 글자 ===== */
+.rinfo { position: absolute; left: 0; top: 0; width: 1206px; pointer-events: none; color: #fff; letter-spacing: -.6px; text-shadow: 0 0 10px rgba(0,0,0,.35), 0 1px 3px rgba(0,0,0,.25); }
+.rinfo > div { position: absolute; left: 62px; white-space: nowrap; }
+.ri-name { top: 1690px; left: 207px !important; height: 98px; display: flex; align-items: center; font-size: 44px; font-weight: 500; }
+.ri-fol { margin-left: 28px; height: 92px; padding: 0 30px; border: 3px solid rgba(255,255,255,.85); border-radius: 50px; display: flex; align-items: center; font-size: 42px; font-weight: 500; box-sizing: border-box; }
+.ri-fol.on { background: rgba(255,255,255,.92); color: #222; text-shadow: none; border-color: transparent; }
+.ri-t1 { top: 1834px; height: 66px; line-height: 66px; font-size: 50px; font-weight: 700; }
+.ri-t2 { top: 1904px; height: 66px; line-height: 66px; font-size: 46px; font-weight: 400; }
+.ri-chips { top: 2010px; display: flex; gap: 27px; text-shadow: none; }
+.ri-chips i { font-style: normal; height: 75px; padding: 0 30px; border-radius: 38px; background: #fff; color: #111; font-size: 42px; font-weight: 400; display: flex; align-items: center; }
