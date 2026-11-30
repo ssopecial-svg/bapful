@@ -212,7 +212,7 @@ img { display: block; -webkit-user-drag: none; user-select: none; pointer-events
 .ctaflow { position: absolute; left: 0; top: 0; width: 1206px; pointer-events: none; z-index: 6; }
 .ctasticky { position: sticky; bottom: 40px; width: 1206px; pointer-events: auto; }
 /* 냉장고 탭 선택 색 */
-.tabon { position: absolute; z-index: 6; border-radius: 44px; background: rgb(51,51,51); color: #fff; font-size: 40px; font-weight: 500; letter-spacing: -.5px; display: flex; align-items: center; justify-content: center; pointer-events: none; }
+.tabon { position: absolute; z-index: 6; border-radius: 56px; background: rgb(51,51,51); color: #fff; font-size: 41px; font-weight: 500; letter-spacing: -.5px; display: flex; align-items: center; justify-content: center; pointer-events: none; }
 /* 정렬 체크 */
 .sortcover { position: absolute; background: #fff; z-index: 6; }
 .sortplain { position: absolute; z-index: 7; background: #fff; color: #111; font-size: 44px; font-weight: 400; letter-spacing: -.5px; display: flex; align-items: center; white-space: nowrap; }

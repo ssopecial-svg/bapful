@@ -665,7 +665,7 @@
     const s = screen(id), c = s.content;
     const tabsX = { fr_cold: [403, 567, '냉장'], fr_frozen: [595, 759, '냉동'], fr_room: [787, 951, '실온'] };
     Object.entries(tabsX).forEach(([to, [a, b, t]]) => hs(c, [a, 520, b, 650], () => to !== id && replace(to), { r: 50 }));
-    const [ta, tb, tt] = tabsX[id]; const on = el('div', 'tabon', c); at(on, ta, 539 - SB, tb - ta, 88); on.textContent = tt;   // 선택된 탭 색
+    const [ta, tb, tt] = tabsX[id]; const ty = id === 'fr_cold' ? 538 : 533; const on = el('div', 'tabon', c); at(on, ta - 1, ty - SB, tb - ta + 2, 112); on.textContent = tt;   // 12/01: 디자인 탭과 같은 크기   // 선택된 탭 색
     // 카테고리 정렬 시트
     const cat = sheetLayer(s, 'cat_sheet', 1248, 1250); cat.sh.classList.add('bottom'); cat.sh.style.left = '-19px';
     hs(cat.sh, [19, 950, 1225, 1120], cat.close, { r: 0 });
