@@ -185,12 +185,12 @@ img { display: block; -webkit-user-drag: none; user-select: none; pointer-events
 
 /* 동네할인 글쓰기 버튼: + → 글쓰기 */
 .dealfab img { filter: drop-shadow(0 6px 14px rgba(0,0,0,.15)); }
-.dealfab img:first-child { clip-path: inset(0 calc(100% - 173px) 0 0 round 87px); opacity: 0; transition: clip-path .35s cubic-bezier(.2,.8,.2,1), opacity .2s; }
+.dealfab img:first-child { clip-path: inset(0 0 0 calc(100% - 173px) round 87px); opacity: 0; transition: clip-path .35s cubic-bezier(.2,.8,.2,1), opacity .2s; }
 .dealfab.open img:first-child { clip-path: inset(0 0 0 0 round 87px); opacity: 1; }
 .dealfab .plusimg { transition: opacity .2s, transform .3s; }
 .dealfab.open .plusimg { opacity: 0; transform: rotate(90deg); }
-.dealfab .hs { width: 173px !important; transition: width .35s; }
-.dealfab.open .hs { width: 337px !important; }
+.dealfab .hs { left: 164px !important; width: 173px !important; transition: left .35s, width .35s; }
+.dealfab.open .hs { left: 0 !important; width: 337px !important; }
 /* 프로필 팔로잉 */
 .followbtn { position: absolute; z-index: 6; display: none; align-items: center; justify-content: center; border-radius: 26px; background: rgb(232,233,235); color: #111; font-size: 46px; font-weight: 600; letter-spacing: -.5px; pointer-events: none; }
 .followbtn.on { display: flex; }
