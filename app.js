@@ -471,8 +471,8 @@
       const nx = i < COOK[e] ? `cook_${e}_${i + 1}` : 'done_' + e;
       // '다음' 버튼: 화면 하단 고정
       const c = M[id].ctas[M[id].ctas.length - 1], cy0 = c[1] - 14, ch = c[3] + 14 - cy0;
-      // 12/01: '다음' 버튼은 항상 화면 맨 아래에 고정 (디자인의 아래 여백 그대로)
-      const bar = pin(cs, null, cy0, M[id].h - cy0); bar.style.width = '1206px'; bar.style.height = ch + 'px'; bar.style.background = `rgb(${M[id].bg.join(',')})`;
+      // 12/01: '다음' 버튼은 화면 맨 아래 디자인 위치에 그대로 (스크롤 따라오지 않음)
+      const bar = el('div', 'abs', cs.content); at(bar, 0, cy0 - SB, 1206, ch); bar.oy = cy0; bar.style.background = `rgb(${M[id].bg.join(',')})`;
       img(U('cta_' + id), bar, 30, 0, 'ctaimg');
       hs(bar, [c[0], c[1], c[2], c[3]], () => go(nx), { r: 50 });
       if (D.dyn.timer[id]) timer(cs, D.dyn.timer[id]);
@@ -901,6 +901,10 @@
       close(); toast('냉장고에 추가했어요'); setTimeout(() => go('fr_list'), 500);
     });
     hs(s.content, [160, 1610, 1040, 1790], open, { r: 60 });
+    // 12/01: 팝업 닫기(X) 버튼
+    const xb = el('div', 'popx', s.content); at(xb, 968, 1172 - SB, 96, 96);
+    xb.innerHTML = '<svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="#333" stroke-width="2.2" stroke-linecap="round"/></svg>';
+    xb.addEventListener('click', e => { e.stopPropagation(); close(); replace('reg_qr'); });
     leave.reg_qr_done = close;
   }
   { const s = screen('reg_manual'); regDock(s); hs(s.content, M.reg_manual.ctas[0], () => { toast('냉장고에 추가했어요'); setTimeout(() => go('fr_cold'), 400); }, { r: 50 }); hs(s.content, [480, 2170, 730, 2270], goBack, { r: 20 }); }
